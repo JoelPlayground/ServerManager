@@ -12,7 +12,9 @@ def receiver():
     while True:
         recv = client.recv(4096)
         recv = recv.decode('utf-8')
+        print()
         print(recv)
+
 
 
 #TODO: Add a sender and receiver with threads
